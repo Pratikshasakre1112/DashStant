@@ -1,5 +1,5 @@
 
-# 📊 DashStant – Zero-Setup Analytics Studio
+# 📊 DashStand– Zero-Setup Analytics Studio
 
 ### Transform Raw Data into Meaningful Business Insights.
 
