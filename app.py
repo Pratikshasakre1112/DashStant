@@ -283,7 +283,7 @@ def page_heading(title, subtitle):
 def brand():
     st.markdown("""
     <div class="brand">
-        <div class="brand-name">Dash<span>Stant</span></div>
+        <div class="brand-name">Dash<span>Stand</span></div>
         <div class="brand-tag">ZERO-SETUP ANALYTICS • INSTANT INSIGHTS</div>
     </div>
     """, unsafe_allow_html=True)
