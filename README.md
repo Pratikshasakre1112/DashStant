@@ -80,7 +80,7 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
-## 📊 How DashStant Works
+## 📊 How DashStand Works
 
 1. Upload a CSV or Excel dataset.
 2. Inspect data quality.
